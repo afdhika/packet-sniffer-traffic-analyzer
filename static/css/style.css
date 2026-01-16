@@ -1,0 +1,213 @@
+/* Packet Sniffer Custom Styles */
+
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Disable card hover effects during dropdown open */
+body.dropdown-open .card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.card-header {
+    border-radius: 8px 8px 0 0;
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.card-title {
+    margin-bottom: 0;
+}
+
+.btn-group .btn {
+    border-radius: 6px;
+    margin-right: 0.5rem;
+}
+
+.dropdown-menu {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    min-width: 180px;
+}
+
+.dropdown-item {
+    transition: background-color 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f0f0f0;
+}
+
+.dropdown-header {
+    color: #007bff;
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+}
+
+.badge {
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+}
+
+table thead {
+    background-color: #343a40;
+    color: white;
+    font-weight: 600;
+}
+
+table tbody tr:hover {
+    background-color: #f0f0f0;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e8f4f8;
+}
+
+code {
+    background-color: #f4f4f4;
+    padding: 0.25rem 0.5rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+}
+
+.status-online {
+    color: #28a745;
+}
+
+.status-offline {
+    color: #dc3545;
+}
+
+.alert {
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 1rem;
+}
+
+footer {
+    background-color: #f8f9fa;
+    margin-top: auto;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Chart styling */
+.chart-container {
+    position: relative;
+    height: 300px;
+    margin-bottom: 1rem;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.table tbody tr {
+    animation: slideIn 0.3s ease-in;
+}
+
+/* Nav Tabs Styling */
+.nav-tabs-dark {
+    border-bottom: 2px solid #dee2e6;
+}
+
+.nav-tabs-dark .nav-link {
+    color: #6c757d;
+    border: none;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.nav-tabs-dark .nav-link:hover {
+    color: #007bff;
+}
+
+.nav-tabs-dark .nav-link.active {
+    color: #007bff;
+    background-color: transparent;
+    border-bottom: 3px solid #007bff;
+}
+
+.tab-content {
+    padding: 0;
+}
+
+.tab-pane {
+    animation: slideIn 0.3s ease-in;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-group .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+}
