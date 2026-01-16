@@ -1,5 +1,9 @@
 # 🔍 Packet Sniffer & Traffic Analyzer
 
+[![GitHub license](https://img.shields.io/github/license/afdhika/packet-sniffer-traffic-analyzer)](https://github.com/afdhika/packet-sniffer-traffic-analyzer/blob/main/LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Flask 2.3](https://img.shields.io/badge/flask-2.3-green.svg)](https://flask.palletsprojects.com/)
+
 A **professional-grade real-time network packet analyzer** with advanced threat detection, live dashboard, and persistent database logging. Built with Python, Scapy, and Flask for modern web interface.
 
 **Perfect for**: Network security learning, portfolio projects, network analysis, or educational purposes.
@@ -407,10 +411,9 @@ For educational and portfolio purposes only.
 
 ## 👤 Author
 
-**Your Name** - Network Security Portfolio  
+**Afdhika Syahputra** - Network Security Portfolio Project  
+GitHub: [@afdhika](https://github.com/afdhika)  
 Created: January 2026  
-Version: 1.0.0 (Final)
+Version: 1.0.0 (Production Ready)
 
 ---
-
-**Last Updated**: January 16, 2026 | [GitHub](https://github.com) | [Portfolio](https://yourportfolio.com)
